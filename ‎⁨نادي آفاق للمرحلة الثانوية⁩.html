@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>نادي آفاق للمرحلة الثانوية</title>
+<meta name="claude:search" content="لوحة إدارة لنادي آفاق الطلابي: إدارة الطلاب، التقييم الأسبوعي، الحضور والغياب، منح وخصم النقاط، المتجر، الرسائل والتقارير. بألوان أخضر مزرق هادئة وواجهة عربية من اليمين لليسار.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--t:#1fb5a8;--td:#0e8f84;--bg:#fff;--card:#f7f8fa;--ink:#2b2f33;--mut:#777f87;--ln:#e3e7ec;--red:#b5451f;--dk:#55575a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#15191c;--card:#1d2226;--ink:#eceff1;--mut:#9aa3aa;--ln:#2b3238}}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Tajawal,Tahoma,sans-serif;font-size:15px}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 18px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;color:var(--td);line-height:1.2}
+.logo b{display:block;font-size:20px}.logo small{font-size:10px;font-weight:500}
+.mk{width:34px;height:44px;background:var(--t);border-radius:8px 8px 14px 14px;transform:skewX(-6deg)}
+.user{display:flex;gap:10px;align-items:center;font-weight:700}
+nav{display:flex;gap:8px;overflow-x:auto;padding:6px 14px 12px;border-bottom:1px solid var(--ln)}
+nav button{white-space:nowrap;border:0;background:var(--card);color:var(--ink);padding:10px 16px;border-radius:99px;font:inherit;cursor:pointer;border:1px solid var(--ln)}
+nav button.on{background:var(--t);color:#fff;border-color:var(--t)}
+main{padding:14px 16px 40px;max-width:1100px;margin:auto}
+h1{font-size:30px;margin:6px 0 2px;font-weight:800}.sub{color:var(--mut);margin:0 0 16px}
+h3{margin:0 0 14px;font-size:19px}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:24px;padding:20px;margin-bottom:16px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.stat{border:1px solid var(--ln);border-radius:22px;padding:16px;background:var(--card);min-height:120px}
+.stat.p{background:var(--t);color:#fff;border-color:var(--t)}
+.stat .n{font-size:40px;font-weight:800;margin-top:6px}.stat small{color:var(--mut)}.stat.p small{color:#e4f3f1}
+.pod{background:var(--dk);color:#fff;border-radius:28px 28px 0 0;padding:26px 26px 0;overflow:hidden}
+.pod h2{margin:0;font-size:32px}.pod p{color:#d4d6d8;margin:6px 0 0}
+.pt{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.chip{background:var(--t);color:#fff;border-radius:99px;padding:12px 20px;font-weight:700}
+.steps{display:flex;align-items:flex-end;justify-content:center;gap:14px;margin-top:20px}
+.st{text-align:center;width:30%;max-width:260px}
+.hex{width:62px;height:68px;margin:0 auto 6px;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:800;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:#fff;color:var(--dk)}
+.st.f .hex{background:var(--t);color:#fff;width:76px;height:84px}
+.st small{display:block;color:#c9cbcd;font-size:12px;margin-bottom:8px}
+.blk{background:#6e7073;border-radius:16px 16px 0 0;font-size:34px;font-weight:800;padding-top:14px;height:130px}
+.st.f .blk{background:var(--t);height:200px}.st.s .blk{height:160px}
+.list{border:1px solid var(--ln);border-top:0;border-radius:0 0 28px 28px;background:var(--bg);margin-bottom:16px}
+.row{display:flex;align-items:center;gap:12px;padding:12px 18px;border-top:1px solid var(--ln)}
+.row:first-child{border-top:0}.row .i{flex:1}.row .i small{display:block;color:var(--mut)}
+.num{width:38px;height:38px;border-radius:12px;background:var(--card);display:flex;align-items:center;justify-content:center;font-weight:700;border:1px solid var(--ln)}
+.num.a{background:var(--t);color:#fff}
+.bar{height:10px;border-radius:9px;background:var(--ln);margin:6px 0 16px;position:relative;direction:ltr}
+.bar i{position:absolute;right:0;top:0;bottom:0;background:var(--t);border-radius:9px}
+.bar{direction:rtl}.bar i{right:0}
+.grp{display:flex;justify-content:space-between;align-items:center;gap:10px}.grp b{font-size:22px}
+label{display:block;font-weight:700;margin:12px 0 6px;font-size:14px}
+input,select,textarea{width:100%;padding:12px 14px;border:1px solid var(--ln);border-radius:16px;background:var(--bg);color:var(--ink);font:inherit}
+textarea{min-height:90px}.f2{display:grid;gap:0 14px;grid-template-columns:1fr 1fr}
+@media(max-width:640px){.f2{grid-template-columns:1fr}.pod h2{font-size:24px}}
+.btn{background:var(--t);color:#fff;border:0;border-radius:14px;padding:12px 20px;font:inherit;font-weight:700;cursor:pointer;margin-top:14px}
+.btn.w{display:block;width:100%}.btn.d{background:var(--dk)}.btn.g{background:var(--bg);color:var(--ink);border:1px solid var(--ln)}
+.lk{border:0;background:none;font:inherit;cursor:pointer;padding:4px 8px}.lk.e{color:var(--td)}.lk.x{color:var(--red)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 12px}
+.tb{border:1px solid var(--ln);background:var(--bg);color:var(--ink);border-radius:99px;padding:8px 18px;font:inherit;cursor:pointer}
+.tb.on{background:var(--t);color:#fff;border-color:var(--t)}
+.tw{overflow-x:auto;background:var(--bg);border:1px solid var(--ln);border-radius:18px}
+table{width:100%;border-collapse:collapse;min-width:640px}th,td{padding:12px;text-align:right;border-top:1px solid var(--ln)}th{border:0;color:var(--mut)}
+.tag{background:#e3f1ef;color:var(--td);border-radius:99px;padding:3px 12px;font-size:13px;font-weight:700}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--bg);padding:6px;border-radius:18px;border:1px solid var(--ln)}
+.seg button{border:0;border-radius:14px;padding:12px;font:inherit;font-weight:700;cursor:pointer;background:none;color:var(--ink)}.seg button.on{background:var(--t);color:#fff}
+.pill{border:1px solid var(--ln);background:var(--bg);color:var(--ink);border-radius:99px;padding:9px 16px;font:inherit;cursor:pointer}
+.pill.on{background:var(--t);color:#fff;border-color:var(--t)}.pill.bad.on{background:var(--red);border-color:var(--red)}
+.ar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 4px;border-top:1px solid var(--ln);flex-wrap:wrap}
+.ar:first-of-type{border-top:0}.ar .pl{display:flex;gap:8px;flex-wrap:wrap}
+.ck{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;background:var(--bg);border:1px solid var(--ln);border-radius:18px;padding:14px}
+.ck label{display:flex;gap:8px;align-items:center;margin:4px 0;font-weight:500}.ck input{width:20px;height:20px}.ck small{margin-inline-start:auto;color:var(--mut)}
+.pg{display:grid;gap:14px;grid-template-columns:1fr 1fr}@media(max-width:640px){.pg{grid-template-columns:1fr}}
+.pr{background:var(--bg);border:1px solid var(--ln);border-radius:20px;padding:18px}.pr h4{margin:0 0 4px;font-size:18px}.pr p{color:var(--mut);margin:0 0 10px}
+.msg{background:var(--bg);border:1px solid var(--ln);border-radius:20px;padding:16px;margin-bottom:12px}
+.msg .m{display:flex;justify-content:space-between;gap:8px;color:var(--mut);font-size:13px}
+.act{display:flex;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--ln)}.act .p{color:var(--td);font-weight:800;min-width:56px}.act small{color:var(--mut);display:block}
+.ring{display:flex;gap:20px;flex-wrap:wrap;align-items:center;justify-content:center}
+.hz{display:flex;align-items:center;gap:10px;margin:8px 0}.hz span{min-width:120px}.hz i{display:block;height:24px;background:var(--t);border-radius:8px}
+.pim{width:100%;height:150px;object-fit:cover;border-radius:14px;margin-bottom:10px}
+.toast{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:var(--dk);color:#fff;padding:12px 22px;border-radius:99px;z-index:9;display:none}
+</style>
+</head>
+<body>
+<header id="hd"></header>
+<nav id="nav"></nav>
+<main id="app"></main>
+<div class="toast" id="toast"></div>
+<script>
+const TABS=[['home','نظرة عامة'],['stu','إدارة الطلاب'],['plan','الأسبوع القادم'],['ev','التقييم الأسبوعي'],['att','الحضور والغياب'],['gr','المنح والخصم'],['shop','إدارة المتجر'],['msg','الرسائل'],['rep','التقارير'],['grp','المجموعات والمعايير'],['sup','المشرفون'],['set','الهوية']];
+const STAB=[['me','حسابي'],['sshop','المتجر'],['smsg','الرسائل']];
+const G=['أثر','القمة','أفق'],GR=['الصف الأول الثانوي','الصف الثاني الثانوي','الصف الثالث الثانوي'];
+const TR=['الثقافي','الاجتماعي','الرياضي','المهارات','الابتكار'];
+const ST=[['حضور','present'],['تأخر','late'],['غياب بعذر','exc'],['غياب بدون عذر','abs']];
+let id=0;const mk=(n,g,gr,p,e)=>({id:++id,name:n,grade:gr,group:g,pts:p,email:e||'',code:'AFQ01 / '+String(1000+id*7).padStart(4,'0')});
+const S={auth:null,lrole:'a',ident:{name:'نادي آفاق',sub:'للمرحلة الثانوية',logo:'',code:'AFQ01'},admins:[{id:1,u:'admin',p:'admin123',name:'عبدالله بن عوير',owner:1,perms:[]}],plan:{date:'',goals:'',tasks:[]},crit:[{n:'الثقافي',p:10},{n:'الاجتماعي',p:10},{n:'الرياضي',p:10},{n:'المهارات',p:10},{n:'الابتكار',p:10}],reasons:['حضور مبكر','مشاركة في نشاط','فوز بمسابقة','التزام بالزي','سلوك سيئ','تأخر'],pimg:'',tab:'home',stuF:'الكل',
+students:[mk('أيمن عبدالله القرني','أثر',0,0),mk('اسامة عبدالله القرني','أثر',0,0),mk('اكرم بكر بجاش منصور','أثر',1,0),mk('ريان دحسان القرني','أثر',0,0),mk('عبد العزيز سعود القحطاني','أثر',0,0),mk('عبد العزيز صالح محمد القرني','أثر',0,0),mk('عبدالله صالح عبد الله الغامدي','أثر',0,0),mk('محمد شايخ الشهراني','أثر',0,0),
+mk('بندر سعد الحربي','القمة',1,1078,'bandar@afaq.edu.sa'),mk('خالد منصور الجهني','القمة',1,88,'khaled@afaq.edu.sa'),mk('زياد ماجد الشمري','القمة',1,88,'ziyad@afaq.edu.sa'),mk('فيصل خالد العتيبي','القمة',0,86),mk('نواف سلمان الغامدي','القمة',1,121),
+mk('أنس هشام المطيري','أفق',2,102),mk('حسام وليد الرشيدي','أفق',2,102),mk('يوسف إبراهيم الزهراني','أفق',2,100),mk('سعود ناصر القحطاني','أفق',1,90),mk('مشاري علي السبيعي','أفق',1,145)],
+gp:{'أثر':2040,'القمة':60,'أفق':30},
+log:[['حسام وليد الرشيدي','مشاركة في النشاط الثقافي',10,'9 ديسمبر 2026 11:24 م'],['بندر سعد الحربي','مشاركة في نشاط',1000,'9 ديسمبر 2026 10:56 م'],['فيصل خالد العتيبي','حضور مبكر',19,'3 ديسمبر 2026 10:28 م'],['سعود ناصر القحطاني','حضور مبكر',15,'2 ديسمبر 2026 10:28 م'],['نواف سلمان الغامدي','حضور مبكر',24,'30 نوفمبر 2026 10:28 م']],
+att:{},cnt:{present:105,late:15,exc:14,abs:6},given:2100,taken:100,
+trk:'الثقافي',evd:{},gmode:1,gsel:{},gmode2:1,
+prods:[['قسيمة مقصف','قسيمة بقيمة 20 ريالاً من مقصف المدرسة',50,29],['دفتر ملاحظات فاخر','دفتر بغلاف جلدي لتدوين أفكارك',80,25],['كوب حراري بشعار النادي','كوب حراري أنيق يحمل هوية نادي آفاق',120,15],['يوم إعفاء من الواجب','إعفاء من واجب واحد بالتنسيق مع المعلم',150,10],['قميص النادي الرسمي','قميص رياضي بألوان النادي',200,12],['سماعات لاسلكية','سماعات بلوتوث عالية الجودة',400,5]],
+msgs:[['مسابقة','انطلاق مسابقة الابتكار','نعلن عن انطلاق مسابقة الابتكار الفصلية. آخر موعد للتسجيل نهاية الأسبوع القادم. الجوائز تصل إلى 300 نقطة!','8 ديسمبر 2026 10:27 م'],['تنبيه','تذكير بالزي الرسمي','نذكّر جميع الأعضاء بضرورة الالتزام بزي النادي في لقاء يوم الثلاثاء.','6 ديسمبر 2026 10:27 م'],['خبر','فوز مجموعة القمة','تهانينا لمجموعة القمة على تصدرها ترتيب المجموعات هذا الشهر.','4 ديسمبر 2026 10:27 م'],['إعلان','الرحلة التحفيزية','سيتم الإعلان عن موعد الرحلة التحفيزية لفرسان النادي العشرة الأوائل قريباً.','2 ديسمبر 2026 10:27 م']],
+edit:null};
+const $=s=>document.querySelector(s),v=s=>($(s)||{}).value,esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const today=()=>new Date().toISOString().slice(0,10);
+const nowS=()=>new Date().toLocaleString('ar-SA',{day:'numeric',month:'long',year:'numeric',hour:'numeric',minute:'2-digit'});
+function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',2200)}
+const gScore=g=>S.students.filter(s=>s.group==g).reduce((a,s)=>a+s.pts,0)+S.gp[g];
+const gCount=g=>S.students.filter(s=>s.group==g).length;
+const ranked=()=>[...S.students].sort((a,b)=>b.pts-a.pts);
+function go(t){S.tab=t;draw();scrollTo(0,0)}
+function can(k){const a=S.auth;if(!a)return false;if(a.role=='student')return STAB.some(t=>t[0]==k);const m=S.admins.find(x=>x.id==a.id);if(!m)return false;if(k=='sup'||k=='set')return !!m.owner;return !!m.owner||m.perms.includes(k)}
+function save(){try{localStorage.setItem('afaqS3',JSON.stringify({...S,gsel:{},edit:null}))}catch(e){}}
+function load(){try{const d=JSON.parse(localStorage.getItem('afaqS3'));if(d)Object.assign(S,d)}catch(e){}id=Math.max(0,...S.students.map(s=>s.id))}
+function draw(){const I=S.ident;document.title=I.name;
+ if(S.auth&&S.auth.role=='student'&&!S.students.some(x=>x.id==S.auth.id))S.auth=null;
+ if(S.auth&&S.auth.role=='admin'&&!S.admins.some(x=>x.id==S.auth.id))S.auth=null;
+ $('#hd').innerHTML=`<div class="user"><span>${S.auth?esc(S.auth.name):''}</span>${S.auth?'<button class="pill" onclick="logout()">تسجيل الخروج</button>':''}</div><div class="logo"><div><b>${esc(I.name)}</b><small>${esc(I.sub)}</small></div>${I.logo?`<img src="${I.logo}" style="height:46px;border-radius:8px">`:'<div class="mk"></div>'}</div>`;
+ if(!S.auth){$('#nav').innerHTML='';$('#app').innerHTML=V.login();return}
+ const T=S.auth.role=='student'?STAB:TABS.filter(t=>can(t[0]));if(!T.some(t=>t[0]==S.tab))S.tab=T[0][0];
+ $('#nav').innerHTML=T.map(t=>`<button class="${S.tab==t[0]?'on':''}" onclick="go('${t[0]}')">${t[1]}</button>`).join('');
+ $('#app').innerHTML=V[S.tab]();save();
+}
+const head=(t,s)=>`<h1>${t}</h1><p class="sub">${s}</p>`;
+const opts=(a,s)=>a.map(x=>`<option ${x==s?'selected':''}>${x}</option>`).join('');
+const V={
+home(){const r=ranked(),top=r.slice(0,10),partic=Object.values(S.evd).reduce((a,o)=>{Object.keys(o).forEach(k=>o[k]&&a.add(k));return a},new Set()).size||10;
+ const tot=S.students.reduce((a,s)=>a+s.pts,0)+Object.values(S.gp).reduce((a,b)=>a+b,0);
+ const L=(s,i)=>`<div class="st ${i==0?'f':i==1?'s':''}"><div class="hex">${s.name[0]}</div><b>${s.name}</b><small>${s.group} · ${s.pts} نقطة</small><div class="blk">${i==0?1:i==1?2:3}</div></div>`;
+ return `<div class="grid" style="margin-bottom:16px"><div class="stat p"><small>عدد الطلاب</small><div class="n">${S.students.length}</div></div>
+ <div class="stat"><small>شاركوا هذا الأسبوع</small><div class="n">${partic}</div><small>في مسار واحد على الأقل</small></div>
+ <div class="stat"><small>لم يشاركوا هذا الأسبوع</small><div class="n">${Math.max(0,S.students.length-partic-8)}</div><small>من الطلاب المقيّمين</small></div>
+ <div class="stat"><small>إجمالي نقاط الطلاب</small><div class="n">${tot}</div></div></div>
+ <div class="pod"><div class="pt"><div><h2>فرسان النادي</h2><p>العشرة الأوائل يتأهلون للرحلة التحفيزية. نافس، شارك، واصنع أثرك.</p></div><div class="chip">مؤهلون للرحلة التحفيزية</div></div>
+ <div class="steps">${L(top[2],2)}${L(top[0],0)}${L(top[1],1)}</div></div>
+ <div class="list">${top.slice(3).map((s,i)=>`<div class="row"><div class="num">${i+4}</div><div class="i"><b>${s.name}</b><small>مجموعة ${s.group} · ${GR[s.grade]}</small></div><b>${s.pts}</b></div>`).join('')}</div>
+ <div class="card"><h3>ترتيب المجموعات</h3>${[...G].sort((a,b)=>gScore(b)-gScore(a)).map((g,i,a)=>`<div class="grp"><div style="display:flex;gap:10px;align-items:center"><div class="num ${i==0?'a':''}">${i+1}</div><div><b>مجموعة ${g}</b><br><small style="color:var(--mut)">${gCount(g)} طالب · نقاط الأعضاء ${gScore(g)-S.gp[g]} · نقاط جماعية ${S.gp[g]}</small></div></div><b>${gScore(g)}</b></div><div class="bar"><i style="width:${gScore(g)/gScore(a[0])*100}%"></i></div>`).join('')}</div>
+ <div class="card"><h3>أحدث عمليات النقاط</h3>${S.log.slice(0,8).map(l=>`<div class="act"><div class="p">${l[2]>0?'+':''}${l[2]}</div><div><b>${l[0]} – ${l[1]}</b><small>${l[3]}</small></div></div>`).join('')}</div>`},
+stu(){const e=S.edit?S.students.find(s=>s.id==S.edit):null,f=S.stuF,L=S.students.filter(s=>f=='الكل'||s.group==f);
+ return head('إدارة الطلاب','إضافة الطلاب وتعديل بياناتهم وتوزيعهم على المجموعات الثلاث')+`<div class="card"><h3>${e?'تعديل طالب':'إضافة طالب جديد'}</h3><div class="f2">
+ <div><label>اسم الطالب *</label><input id="a1" value="${e?esc(e.name):''}"></div><div><label>اسم المدرسة / الجهة *</label><input id="a2" value="ثانوية الأمير سلطان"></div>
+ <div><label>كود الجهة *</label><input id="a3" value="${esc(S.ident.code)}"></div><div><label>كود الطالب *</label><input id="a4" value="${e?e.code.split(' / ')[1]:''}"></div>
+ <div><label>الفئة *</label><select id="a5">${GR.map((g,i)=>`<option value="${i}" ${e&&e.grade==i?'selected':''}>${g}</option>`).join('')}</select></div><div><label>المجموعة *</label><select id="a6">${opts(G,e&&e.group)}</select></div>
+ <div><label>البريد الإلكتروني</label><input id="a7" value="${e?e.email:''}"></div><div><label>رقم الجوال</label><input id="a8"></div></div>
+ <button class="btn" onclick="saveStu()">${e?'حفظ التعديل':'إضافة الطالب'}</button></div>
+ <div class="card"><h3>قائمة الطلاب (${S.students.length})</h3><div class="tabs">${['الكل',...G].map(g=>`<button class="tb ${f==g?'on':''}" onclick="S.stuF='${g}';draw()">${g}</button>`)}</div>
+ <div class="tw"><table><tr><th>الطالب</th><th>الأكواد</th><th>الفئة</th><th>المجموعة</th><th>النقاط</th><th>الرصيد</th><th></th></tr>${L.map(s=>`<tr><td><b>${s.name}</b>${s.email?`<br><small style="color:var(--mut)">${s.email}</small>`:''}</td><td dir="ltr" style="text-align:right">${s.code}</td><td>${GR[s.grade]}</td><td><span class="tag">${s.group}</span></td><td><b>${s.pts}</b></td><td>${s.pts}</td><td style="white-space:nowrap"><button class="lk e" onclick="S.edit=${s.id};draw();scrollTo(0,0)">تعديل</button><button class="lk x" onclick="delStu(${s.id})">حذف</button></td></tr>`).join('')}</table></div></div>`},
+ev(){const d=S.evd[S.trk]=S.evd[S.trk]||{};const n=S.students.filter(s=>d[s.id]===true).length;
+ return head('التقييم الأسبوعي','سجّل مشاركة كل طالب (مشارك / غير مشارك) في مسارات النادي الخمسة')+`<div class="card"><div class="f2"><div><label>الأسبوع (أي يوم فيه)</label><input type="date" id="ed" value="${S.edate||today()}" onchange="S.edate=this.value"></div><div><label>المسار</label><select onchange="S.trk=this.value;draw()">${opts(TR,S.trk)}</select></div></div></div>
+ <div class="tabs">${TR.map(t=>`<button class="tb ${S.trk==t?'on':''}" onclick="S.trk='${t}';draw()">${t}</button>`).join('')}</div>
+ <div class="card"><h3>المسار ${S.trk}</h3><div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:10px"><span class="tag">شارك: ${n}</span><span class="tag" style="background:#f4e3dc;color:var(--red)">لم يشارك: ${S.students.filter(s=>d[s.id]===false).length}</span><span style="color:var(--mut)">كل مشاركة جديدة تمنح الطالب ${tp()} نقاط تلقائياً</span><button class="pill" onclick="allEv()">تحديد الكل مشارك</button></div>
+ ${G.map(g=>`<h3 style="margin-top:18px">مجموعة ${g}</h3><div class="tw" style="padding:0 14px">${S.students.filter(s=>s.group==g).map(s=>`<div class="ar"><div><b>${s.name}</b><br><small style="color:var(--mut)">${GR[s.grade]}</small></div><div class="pl"><button class="pill ${d[s.id]===true?'on':''}" onclick="setEv(${s.id},true)">مشارك</button><button class="pill ${d[s.id]===false?'on':''}" onclick="setEv(${s.id},false)">غير مشارك</button></div></div>`).join('')}</div>`).join('')}
+ <button class="btn w" onclick="saveEv()">حفظ التقييم الأسبوعي</button></div>`},
+att(){return head('تسجيل الحضور والغياب','حضور، تأخر، غياب بعذر أو غياب بدون عذر لكل طالب')+`<div class="card"><label>تاريخ اللقاء</label><input type="date" id="ad" value="${S.adate||today()}" onchange="S.adate=this.value;draw()"></div>
+ <div class="card"><h3>سجل يوم ${new Date(S.adate||today()).toLocaleDateString('ar-SA',{day:'numeric',month:'long',year:'numeric'})}</h3><button class="pill" onclick="S.students.forEach(s=>S.att[s.id]='present');draw()">تحديد الجميع حاضر</button>
+ ${G.map(g=>`<h3 style="margin-top:18px">مجموعة ${g}</h3><div class="tw" style="padding:0 14px">${S.students.filter(s=>s.group==g).map(s=>`<div class="ar"><b>${s.name}</b><div class="pl">${ST.map(x=>`<button class="pill ${x[1]=='abs'?'bad':''} ${S.att[s.id]==x[1]?'on':''}" onclick="S.att[${s.id}]='${x[1]}';draw()">${x[0]}</button>`).join('')}</div></div>`).join('')}</div>`).join('')}
+ <button class="btn w" onclick="saveAtt()">حفظ سجل الحضور</button></div>`},
+gr(){const sel=Object.keys(S.gsel).filter(k=>S.gsel[k]);const seg=(k)=>`<div class="seg"><button class="${S[k]?'on':''}" onclick="S.${k}=1;draw()">منح نقاط</button><button class="${S[k]?'':'on'}" onclick="S.${k}=0;draw()">خصم نقاط</button></div>`;
+ return head('المنح والخصم','امنح أو اخصم نقاطاً للطلاب أو المجموعات')+`<div class="card"><h3>نقاط الطلاب</h3>${seg('gmode')}<label>اختر الطلاب (${sel.length} محدد)</label><div class="tabs"><button class="pill" onclick="selG()">الكل</button>${G.map(g=>`<button class="pill" onclick="selG('${g}')">${g}</button>`).join('')}<button class="pill" onclick="S.gsel={};draw()">إلغاء التحديد</button></div>
+ <div class="ck">${S.students.map(s=>`<label><input type="checkbox" ${S.gsel[s.id]?'checked':''} onchange="S.gsel[${s.id}]=this.checked;draw()">${s.name}<small>${s.group}</small></label>`).join('')}</div>
+ <div class="f2"><div><label>عدد النقاط</label><input type="number" id="g1" value="10"></div><div><label>السبب</label><select id="g2">${opts(S.reasons)}</select></div></div>
+ <label>ملاحظات (اختياري)</label><textarea></textarea><button class="btn w" ${sel.length?'':'disabled style="opacity:.5"'} onclick="doGrant()">تنفيذ ${S.gmode?'المنح':'الخصم'}</button></div>
+ <div class="card"><h3>نقاط المجموعات</h3>${seg('gmode2')}<div class="f2"><div><label>المجموعة</label><select id="h1">${opts(G)}</select></div><div><label>عدد النقاط</label><input type="number" id="h2" value="20"></div></div><label>السبب</label><input id="h3" placeholder="مثال: الفوز بتحدي المجموعات"><button class="btn w" onclick="doGroup()">تحديث نقاط المجموعة</button></div>
+ <div class="card"><h3>ترتيب المجموعات</h3>${[...G].sort((a,b)=>gScore(b)-gScore(a)).map((g,i,a)=>`<div class="grp"><b>مجموعة ${g}</b><b>${gScore(g)}</b></div><div class="bar"><i style="width:${gScore(g)/gScore(a[0])*100}%"></i></div>`).join('')}</div>`},
+shop(){return head('إدارة المتجر الإلكتروني','أضف المنتجات وعدّل أسعارها بالنقاط وكمياتها المتوفرة')+`<div class="card"><h3>إضافة منتج جديد</h3><label>اسم المنتج *</label><input id="p1"><label>الوصف</label><textarea id="p2"></textarea><label>صورة المنتج</label><input type="file" accept="image/*" onchange="img(this,320,d=>{S.pimg=d;toast('تم رفع الصورة')})"><div class="f2"><div><label>السعر بالنقاط *</label><input type="number" id="p3" value="50"></div><div><label>الكمية المتوفرة *</label><input type="number" id="p4" value="10"></div></div><button class="btn" onclick="addProd()">إضافة المنتج</button></div>
+ <div class="card"><h3>المنتجات (${S.prods.length})</h3><div class="pg">${S.prods.map((p,i)=>`<div class="pr">${p[4]?`<img src="${p[4]}" class="pim">`:''}<h4>${esc(p[0])}</h4><p>${p[1]}</p><div>السعر: <b style="color:var(--td)">${p[2]} نقطة</b> &nbsp; الكمية: <b>${p[3]}</b></div><div style="margin-top:10px"><button class="lk e" onclick="editProd(${i})">تعديل</button><button class="lk x" onclick="S.prods.splice(${i},1);draw()">حذف</button></div></div>`).join('')}</div></div>`},
+msg(){return head('مركز الرسائل','أرسل رسائل عامة لجميع الأعضاء أو رسائل خاصة لطالب محدد')+`<div class="card"><h3>رسالة جديدة</h3><div class="f2"><div><label>المستلم</label><select id="m1"><option>رسالة عامة – جميع أعضاء النادي</option>${S.students.map(s=>`<option>${s.name}</option>`).join('')}</select></div><div><label>نوع الرسالة</label><select id="m2">${opts(['إعلان','خبر','تنبيه','مسابقة'])}</select></div></div><label>العنوان</label><input id="m3"><label>نص الرسالة</label><textarea id="m4"></textarea><button class="btn" onclick="sendMsg()">إرسال الرسالة</button></div>
+ <div class="card"><h3>الرسائل المرسلة</h3>${S.msgs.map((m,i)=>`<div class="msg"><div class="m"><span><span class="tag">${m[0]}</span> <span class="tag" style="background:var(--ln);color:var(--ink)">${m[4]||'عامة'}</span> &nbsp;${m[3]}</span><button class="lk x" onclick="S.msgs.splice(${i},1);draw()">حذف</button></div><h4 style="margin:10px 0 4px;font-size:17px">${esc(m[1])}</h4><div>${esc(m[2])}</div></div>`).join('')}</div>`},
+rep(){const c=S.cnt,tot=c.present+c.late+c.exc+c.abs,pc=x=>Math.round(x/tot*100),cols=['#1fb5a8','#8fdcd4','#55575a','#b5451f'],K=['present','late','exc','abs'],N=['حضور','تأخر','غياب بعذر','غياب بدون عذر'];
+ let a=0;const R=70,C=2*Math.PI*R,arcs=K.map((k,i)=>{const l=c[k]/tot*C,o=`<circle cx="100" cy="100" r="${R}" fill="none" stroke="${cols[i]}" stroke-width="22" stroke-dasharray="${l} ${C-l}" stroke-dashoffset="${-a}" transform="rotate(-90 100 100)"/>`;a+=l;return o}).join('');
+ const mx=Math.max(S.given,S.taken,1),why={};S.log.forEach(l=>why[l[1]]=(why[l[1]]||0)+Math.abs(l[2]));
+ return head('التقارير والإحصائيات','إحصائيات الحضور والغياب والمنح والخصم لجميع طلاب النادي')+`<div class="grid" style="margin-bottom:16px"><div class="stat p"><small>نسبة الحضور</small><div class="n">${pc(c.present)}%</div></div><div class="stat"><small>سجلات الحضور</small><div class="n">${tot}</div></div><div class="stat"><small>إجمالي المنح</small><div class="n">${S.given}</div></div><div class="stat"><small>إجمالي الخصم</small><div class="n">${S.taken}</div></div></div>
+ <div class="card"><h3>إحصائيات الحضور والغياب</h3><div class="ring"><svg width="200" height="200" viewBox="0 0 200 200">${arcs}</svg><div class="grid" style="flex:1;min-width:240px">${K.map((k,i)=>`<div class="stat" style="min-height:0"><small><span style="color:${cols[i]}">●</span> ${N[i]}</small><div class="n" style="font-size:26px">${pc(c[k])}%</div><small>${c[k]} سجل</small></div>`).join('')}</div></div></div>
+ <div class="card"><h3>إحصائيات المنح والخصم</h3><svg viewBox="0 0 300 160" style="width:100%;max-width:520px"><rect x="60" y="${150-S.given/mx*130}" width="60" height="${S.given/mx*130}" rx="8" fill="#1fb5a8"/><rect x="180" y="${150-Math.max(S.taken/mx*130,5)}" width="60" height="${Math.max(S.taken/mx*130,5)}" rx="8" fill="#b5451f"/><text x="90" y="158" text-anchor="middle" font-size="11" fill="currentColor">المنح</text><text x="210" y="158" text-anchor="middle" font-size="11" fill="currentColor">الخصم</text></svg></div>
+ <div class="card"><h3>تفصيل أسباب النقاط</h3>${Object.entries(why).sort((a,b)=>b[1]-a[1]).map(([k,x])=>`<div class="hz"><span>${k}</span><i style="width:${x/Math.max(...Object.values(why))*70}%"></i><b>${x}</b></div>`).join('')}</div>`}
+};
+const tp=()=>(S.crit.find(c=>c.n==S.trk)||{p:10}).p;
+function sync(){G.splice(0,G.length,...Object.keys(S.gp));TR.splice(0,TR.length,...S.crit.map(c=>c.n));if(!TR.includes(S.trk))S.trk=TR[0]}
+function img(inp,max,cb){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,max/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);cb(c.toDataURL('image/webp',.85))};im.src=r.result};r.readAsDataURL(f)}
+Object.assign(V,{
+login(){const s=S.lrole=='s';return `<div class="card" style="max-width:440px;margin:30px auto"><h3>تسجيل الدخول</h3><div class="seg"><button class="${s?'':'on'}" onclick="S.lrole='a';draw()">مشرف</button><button class="${s?'on':''}" onclick="S.lrole='s';draw()">طالب</button></div><label>${s?'كود الطالب (الأرقام بعد /)':'اسم المستخدم'}</label><input id="l1"><label>كلمة المرور</label><input id="l2" type="password" onkeydown="if(event.key=='Enter')login()"><button class="btn w" onclick="login()">دخول</button><p class="sub" style="margin-top:12px">${s?'كلمة المرور الافتراضية للطالب هي كوده.':'المشرف الرئيسي: admin / admin123'}</p></div>`},
+me(){const s=S.students.find(x=>x.id==S.auth.id),r=ranked().findIndex(x=>x.id==s.id)+1;return head('أهلاً '+esc(s.name),`مجموعة ${s.group} · ${GR[s.grade]}`)+`<div class="grid" style="margin-bottom:16px"><div class="stat p"><small>رصيد النقاط</small><div class="n">${s.pts}</div></div><div class="stat"><small>ترتيبك في النادي</small><div class="n">${r}</div><small>${r<=10?'ضمن المؤهلين للرحلة':'نافس للدخول في العشرة الأوائل'}</small></div><div class="stat"><small>نقاط مجموعتك</small><div class="n">${gScore(s.group)}</div></div></div><div class="card"><h3>سجل نقاطك</h3>${S.log.filter(l=>l[0]==s.name).map(l=>`<div class="act"><div class="p">${l[2]>0?'+':''}${l[2]}</div><div><b>${l[1]}</b><small>${l[3]}</small></div></div>`).join('')||'<p class="sub">لا توجد عمليات بعد.</p>'}</div>`},
+sshop(){const s=S.students.find(x=>x.id==S.auth.id);return head('المتجر','رصيدك: '+s.pts+' نقطة')+`<div class="pg">${S.prods.map((p,i)=>`<div class="pr">${p[4]?`<img src="${p[4]}" class="pim">`:''}<h4>${esc(p[0])}</h4><p>${esc(p[1])}</p><div>السعر: <b style="color:var(--td)">${p[2]} نقطة</b> &nbsp; المتوفر: <b>${p[3]}</b></div><button class="btn" ${p[3]<1||s.pts<p[2]?'disabled style="opacity:.5"':''} onclick="buy(${i})">استبدال</button></div>`).join('')}</div>`},
+smsg(){const s=S.students.find(x=>x.id==S.auth.id);return head('الرسائل','رسائل النادي لك')+S.msgs.filter(m=>(m[4]||'عامة')=='عامة'||m[4]==s.name).map(m=>`<div class="msg"><div class="m"><span class="tag">${m[0]}</span><span>${m[3]}</span></div><h4 style="margin:10px 0 4px;font-size:17px">${esc(m[1])}</h4><div>${esc(m[2])}</div></div>`).join('')},
+plan(){const P=S.plan,dn=P.tasks.filter(t=>t.d).length;return head('الاستعداد للأسبوع القادم','جهّز وخطّط لأنشطة الأسبوع القادم')+`<div class="card"><div class="f2"><div><label>بداية الأسبوع القادم</label><input type="date" value="${P.date}" onchange="S.plan.date=this.value;save()"></div><div><label>الهدف العام للأسبوع</label><input value="${esc(P.goals)}" onchange="S.plan.goals=this.value;save()"></div><div><label>المهمة</label><input id="t1"></div><div><label>المسار</label><select id="t2">${opts(TR)}</select></div></div><button class="btn" onclick="addTask()">إضافة مهمة</button></div><div class="card"><h3>مهام الأسبوع (${dn}/${P.tasks.length})</h3><div class="bar"><i style="width:${P.tasks.length?dn/P.tasks.length*100:0}%"></i></div>${P.tasks.map((t,i)=>`<div class="ar"><label style="display:flex;gap:10px;align-items:center;margin:0;font-weight:500"><input type="checkbox" style="width:20px" ${t.d?'checked':''} onchange="S.plan.tasks[${i}].d=this.checked;draw()"><span style="${t.d?'text-decoration:line-through;color:var(--mut)':''}">${esc(t.t)}</span><span class="tag">${esc(t.k)}</span></label><button class="lk x" onclick="S.plan.tasks.splice(${i},1);draw()">حذف</button></div>`).join('')||'<p class="sub">لا توجد مهام بعد.</p>'}</div>`},
+grp(){return head('المجموعات ومعايير التقييم','عدّل المجموعات ومسارات التقييم ونقاطها وأسباب المنح')+`<div class="card"><h3>المجموعات</h3>${G.map((g,i)=>`<div class="ar"><span><b>${esc(g)}</b> <small style="color:var(--mut)">${gCount(g)} طالب</small></span><button class="lk x" onclick="delGrp(${i})">حذف</button></div>`).join('')}<label>اسم مجموعة جديدة</label><input id="n1"><button class="btn" onclick="addGrp()">إضافة مجموعة</button></div><div class="card"><h3>مسارات التقييم ونقاطها</h3>${S.crit.map((c,i)=>`<div class="ar"><b>${esc(c.n)}</b><span>${c.p} نقطة <button class="lk x" onclick="delCrit(${i})">حذف</button></span></div>`).join('')}<div class="f2"><div><label>اسم المسار</label><input id="c1"></div><div><label>النقاط لكل مشاركة</label><input type="number" id="c2" value="10"></div></div><button class="btn" onclick="addCrit()">إضافة مسار</button></div><div class="card"><h3>أسباب المنح والخصم (افصل بفاصلة)</h3><textarea id="r1">${esc(S.reasons.join('، '))}</textarea><button class="btn" onclick="S.reasons=v('#r1').split(/[,،]/).map(x=>x.trim()).filter(Boolean);toast('تم الحفظ');draw()">حفظ الأسباب</button></div>`},
+set(){const I=S.ident;return head('إعدادات الهوية','تحكم باسم النادي وشعاره وكود الجهة')+`<div class="card"><div class="f2"><div><label>اسم النادي</label><input id="i1" value="${esc(I.name)}"></div><div><label>الوصف تحت الاسم</label><input id="i2" value="${esc(I.sub)}"></div><div><label>كود الجهة</label><input id="i3" value="${esc(I.code)}"></div><div><label>الشعار</label><input type="file" accept="image/*" onchange="img(this,200,d=>{S.ident.logo=d;draw()})"></div></div><button class="btn" onclick="S.ident.name=v('#i1');S.ident.sub=v('#i2');S.ident.code=v('#i3');toast('تم الحفظ');draw()">حفظ الهوية</button> ${I.logo?'<button class="btn g" onclick="S.ident.logo=\'\';draw()">إزالة الشعار</button>':''}</div>`},
+sup(){return head('المشرفون والصلاحيات','أضف مشرفين وحدد الأقسام المتاحة لكل منهم')+`<div class="card"><h3>مشرف جديد</h3><div class="f2"><div><label>الاسم</label><input id="u1"></div><div><label>اسم المستخدم</label><input id="u2"></div><div><label>كلمة المرور</label><input id="u3"></div></div><label>الصلاحيات</label><div class="ck">${TABS.filter(t=>!['sup','set'].includes(t[0])).map(t=>`<label><input type="checkbox" class="up" value="${t[0]}" checked>${t[1]}</label>`).join('')}</div><button class="btn" onclick="addAdm()">إضافة المشرف</button></div><div class="card"><h3>المشرفون (${S.admins.length})</h3>${S.admins.map(a=>`<div class="ar"><span><b>${esc(a.name)}</b> <small style="color:var(--mut)">${esc(a.u)} · ${a.owner?'مشرف رئيسي':a.perms.length+' صلاحية'}</small></span>${a.owner?'':`<button class="lk x" onclick="S.admins=S.admins.filter(x=>x.id!=${a.id});draw()">حذف</button>`}</div>`).join('')}</div>`}
+});
+function login(){const u=v('#l1').trim(),p=v('#l2');if(S.lrole=='s'){const s=S.students.find(x=>x.code.split(' / ')[1]==u&&(x.pw||u)==p);if(!s)return toast('بيانات الدخول غير صحيحة');S.auth={role:'student',id:s.id,name:s.name};S.tab='me'}else{const a=S.admins.find(x=>x.u==u&&x.p==p);if(!a)return toast('بيانات الدخول غير صحيحة');S.auth={role:'admin',id:a.id,name:a.name};S.tab='home'}draw()}
+function logout(){S.auth=null;draw()}
+function buy(i){const s=S.students.find(x=>x.id==S.auth.id),p=S.prods[i];if(p[3]<1||s.pts<p[2])return;s.pts-=p[2];p[3]--;S.taken+=p[2];S.log.unshift([s.name,'استبدال: '+p[0],-p[2],nowS()]);toast('تم الاستبدال');draw()}
+function addTask(){const t=v('#t1').trim();if(!t)return toast('اكتب المهمة');S.plan.tasks.push({t,k:v('#t2'),d:0});draw()}
+function addGrp(){const n=v('#n1').trim();if(!n||S.gp[n]!=null)return toast('أدخل اسماً غير مكرر');S.gp[n]=0;sync();draw()}
+function delGrp(i){const g=G[i];if(gCount(g))return toast('انقل طلاب المجموعة أولاً');if(G.length<2)return;delete S.gp[g];sync();draw()}
+function addCrit(){const n=v('#c1').trim();if(!n||TR.includes(n))return toast('أدخل اسماً غير مكرر');S.crit.push({n,p:+v('#c2')||10});sync();draw()}
+function delCrit(i){if(S.crit.length<2)return;S.crit.splice(i,1);sync();draw()}
+function addAdm(){const n=v('#u1').trim(),u=v('#u2').trim(),p=v('#u3');if(!n||!u||!p||S.admins.some(a=>a.u==u))return toast('أكمل البيانات باسم مستخدم غير مكرر');S.admins.push({id:Date.now(),u,p,name:n,perms:[...document.querySelectorAll('.up:checked')].map(x=>x.value)});draw()}
+function saveStu(){const n=v('#a1').trim(),c=v('#a4').trim();if(!n||!c)return toast('أدخل اسم الطالب وكوده');
+ if(S.edit){const s=S.students.find(x=>x.id==S.edit);Object.assign(s,{name:n,grade:+v('#a5'),group:v('#a6'),email:v('#a7'),code:v('#a3')+' / '+c});S.edit=null}
+ else S.students.push({id:++id,name:n,grade:+v('#a5'),group:v('#a6'),pts:0,email:v('#a7'),code:v('#a3')+' / '+c});toast('تم الحفظ');draw()}
+function delStu(i){if(S.delC!=i){S.delC=i;return toast('اضغط حذف مرة أخرى للتأكيد')}S.students=S.students.filter(s=>s.id!=i);S.delC=0;draw()}
+function setEv(i,x){S.evd[S.trk][i]=x;draw()}
+function allEv(){S.students.forEach(s=>S.evd[S.trk][s.id]=true);draw()}
+function saveEv(){const d=S.evd[S.trk],sv=S.evSaved=S.evSaved||{};let n=0;S.students.forEach(s=>{const k=S.trk+(S.edate||today())+s.id;if(d[s.id]===true&&!sv[k]){sv[k]=1;const q=tp();s.pts+=q;n++;S.log.unshift([s.name,'مشاركة في النشاط '+S.trk,q,nowS()]);S.given+=q}});toast(n?`تم الحفظ ومنح ${n*tp()} نقطة`:'تم حفظ التقييم');draw()}
+function saveAtt(){let n=0;S.students.forEach(s=>{if(S.att[s.id]){S.cnt[S.att[s.id]]++;n++}});S.att={};toast(n?`تم حفظ ${n} سجل`:'لم يتم تحديد أي طالب');draw()}
+function selG(g){S.students.forEach(s=>{if(!g||s.group==g)S.gsel[s.id]=true});draw()}
+function doGrant(){const p=Math.abs(+v('#g1'))*(S.gmode?1:-1),r=v('#g2');if(!p)return toast('أدخل عدد النقاط');
+ S.students.forEach(s=>{if(S.gsel[s.id]){s.pts=Math.max(0,s.pts+p);S.log.unshift([s.name,r,p,nowS()])}});p>0?S.given+=p*Object.values(S.gsel).filter(Boolean).length:S.taken+=-p*Object.values(S.gsel).filter(Boolean).length;S.gsel={};toast('تم التنفيذ');draw()}
+function doGroup(){const p=Math.abs(+v('#h2'))*(S.gmode2?1:-1);if(!p)return toast('أدخل عدد النقاط');S.gp[v('#h1')]=Math.max(0,S.gp[v('#h1')]+p);p>0?S.given+=p:S.taken+=-p;toast('تم تحديث نقاط المجموعة');draw()}
+function addProd(){const n=v('#p1').trim();if(!n)return toast('أدخل اسم المنتج');
+ const p=[n,v('#p2'),+v('#p3'),+v('#p4'),S.pimg||(S.pe!=null?S.prods[S.pe][4]:'')];S.pimg='';if(S.pe!=null){S.prods[S.pe]=p;S.pe=null}else S.prods.unshift(p);draw()}
+function editProd(i){S.pe=i;const p=S.prods[i];draw();$('#p1').value=p[0];$('#p2').value=p[1];$('#p3').value=p[2];$('#p4').value=p[3];$('#p1').scrollIntoView({block:'center'})}
+function sendMsg(){const t=v('#m3').trim(),b=v('#m4').trim();if(!t||!b)return toast('أدخل العنوان والنص');const who=v('#m1');S.msgs.unshift([v('#m2'),t,b,nowS(),who.startsWith('رسالة عامة')?'عامة':who]);toast('تم الإرسال');draw()}
+load();sync();draw();
+</script>
+</body>
+</html>
